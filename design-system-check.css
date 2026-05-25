@@ -1,0 +1,420 @@
+/* ==========================================================================
+   Design System 2.0 — Página de verificación tipográfica
+   Tokens alineados con DESIGN-SYSTEM.md
+   ========================================================================== */
+
+:root {
+  /* Tipografía */
+  --font-family-base: "Poppins", system-ui, sans-serif;
+
+  --font-h5-size: 2rem;
+  --font-h6-size: 1.5rem;
+  --font-body-20-size: 1.25rem;
+  --font-body-16-size: 1rem;
+  --font-body-14-size: 0.875rem;
+  --font-body-12-size: 0.75rem;
+  --font-overline-16-size: 1rem;
+  --font-overline-14-size: 0.875rem;
+  --font-overline-12-size: 0.75rem;
+  --font-overline-10-size: 0.625rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-line-height-compact: 1;
+  --font-letter-spacing-default: 0;
+  --font-letter-spacing-overline: 0.02em;
+
+  /* Superficies (página de check) */
+  --color-bg-page: #f8f9fa;
+  --color-bg-content: #ffffff;
+  --color-text-primary: #080b10;
+  --color-text-title: #1f1f1f;
+  --color-text-muted: #4b4b4b;
+  --color-text-meta: #8e8e8e;
+  --color-border: #080b10;
+  --color-border-subtle: #e1e1e1;
+  --color-accent: #2a4a93;
+  --color-info-bg: #ffffff;
+
+  /* Espaciado */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  --spacing-page-x: 6rem;
+
+  /* Bordes */
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 1.875rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-body-14-size);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-line-height-compact);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-page);
+  min-height: 100vh;
+}
+
+/* --------------------------------------------------------------------------
+   Utilidades tipográficas
+   -------------------------------------------------------------------------- */
+
+.text-h5 {
+  font-size: var(--font-h5-size);
+  line-height: var(--font-line-height-compact);
+}
+
+.text-h6 {
+  font-size: var(--font-h6-size);
+  line-height: var(--font-line-height-compact);
+}
+
+.text-body-20 { font-size: var(--font-body-20-size); }
+.text-body-16 { font-size: var(--font-body-16-size); }
+.text-body-14 { font-size: var(--font-body-14-size); }
+.text-body-12 { font-size: var(--font-body-12-size); }
+
+.text-overline-16,
+.text-overline-14,
+.text-overline-12,
+.text-overline-10 {
+  text-transform: uppercase;
+  letter-spacing: var(--font-letter-spacing-overline);
+  line-height: var(--font-line-height-compact);
+}
+
+.text-overline-16 { font-size: var(--font-overline-16-size); }
+.text-overline-14 { font-size: var(--font-overline-14-size); }
+.text-overline-12 { font-size: var(--font-overline-12-size); }
+.text-overline-10 { font-size: var(--font-overline-10-size); }
+
+.font-regular { font-weight: var(--font-weight-regular); }
+.font-medium { font-weight: var(--font-weight-medium); }
+.font-semibold { font-weight: var(--font-weight-semibold); }
+.font-bold { font-weight: var(--font-weight-bold); }
+
+/* --------------------------------------------------------------------------
+   Layout de página
+   -------------------------------------------------------------------------- */
+
+.check-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+}
+
+.check-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 7.5rem;
+  padding-inline: var(--spacing-page-x);
+}
+
+.check-page__meta {
+  font-size: var(--font-body-16-size);
+  color: var(--color-text-meta);
+  line-height: 1.5;
+}
+
+.check-page__brand {
+  font-size: var(--font-body-14-size);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+}
+
+.check-page__main {
+  flex: 1;
+  padding: var(--spacing-2xl) var(--spacing-page-x) var(--spacing-3xl);
+}
+
+.check-page__intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.check-page__title {
+  font-size: 4rem;
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-title);
+  line-height: 1.5;
+}
+
+.check-page__description {
+  font-size: var(--font-h6-size);
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  max-width: 70rem;
+}
+
+.check-page__separator {
+  border: none;
+  border-top: 1px solid var(--color-border-subtle);
+  margin-block: var(--spacing-2xl);
+}
+
+.check-page__content {
+  background-color: var(--color-bg-content);
+  padding: var(--spacing-3xl);
+}
+
+.check-page__footer {
+  padding: var(--spacing-xl) var(--spacing-page-x);
+}
+
+.check-page__copyright {
+  font-size: var(--font-body-14-size);
+  font-weight: var(--font-weight-medium);
+  color: #d1d7d9;
+}
+
+/* --------------------------------------------------------------------------
+   Typeface / espécimen
+   -------------------------------------------------------------------------- */
+
+.typeface {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3xl);
+  margin-bottom: var(--spacing-3xl);
+}
+
+.typeface__name {
+  font-size: 3rem;
+  letter-spacing: -0.06rem;
+  line-height: 1.25;
+}
+
+.typeface__sample {
+  font-size: 7rem;
+  line-height: 1;
+}
+
+.typeface__specimen {
+  font-size: 3rem;
+  letter-spacing: -0.06rem;
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   Escala tipográfica
+   -------------------------------------------------------------------------- */
+
+.type-scale-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3xl);
+}
+
+.type-scale-group + .type-scale-group {
+  margin-top: var(--spacing-3xl);
+  padding-top: var(--spacing-3xl);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.type-scale-group__heading {
+  font-size: var(--font-body-20-size);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--spacing-md);
+}
+
+.type-scale {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.type-scale__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.type-scale__title {
+  font-size: var(--font-h6-size);
+  font-weight: var(--font-weight-semibold);
+}
+
+.type-scale__meta {
+  font-size: var(--font-h6-size);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.type-scale__row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+  list-style: none;
+}
+
+.type-scale__item {
+  min-width: 0;
+  word-break: break-word;
+}
+
+/* --------------------------------------------------------------------------
+   Banner informativo
+   -------------------------------------------------------------------------- */
+
+.check-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-2xl);
+  padding: 1.25rem 0.9375rem;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--border-radius-sm);
+  background-color: var(--color-info-bg);
+}
+
+.check-banner__icon {
+  flex-shrink: 0;
+  width: 1.6875rem;
+  height: 1.6875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-body-16-size);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+}
+
+.check-banner__text {
+  font-size: var(--font-h6-size);
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.check-banner__link {
+  color: var(--color-accent);
+  font-weight: var(--font-weight-medium);
+}
+
+/* --------------------------------------------------------------------------
+   Panel de auditoría (DevTools helper)
+   -------------------------------------------------------------------------- */
+
+.audit-panel {
+  margin-top: var(--spacing-2xl);
+  padding: var(--spacing-lg);
+  background-color: #15243e;
+  color: #ffffff;
+  border-radius: var(--border-radius-sm);
+}
+
+.audit-panel__title {
+  font-size: var(--font-body-16-size);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-md);
+}
+
+.audit-panel__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  list-style: none;
+  font-size: var(--font-body-12-size);
+  color: #9ba0ab;
+  line-height: 1.6;
+}
+
+.audit-panel__list code {
+  font-family: ui-monospace, monospace;
+  font-size: var(--font-body-12-size);
+  color: #7f92be;
+}
+
+/* --------------------------------------------------------------------------
+   Responsivo
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 75rem) {
+  :root {
+    --spacing-page-x: 3rem;
+  }
+
+  .check-page__title {
+    font-size: 3rem;
+  }
+
+  .typeface__sample {
+    font-size: 5rem;
+  }
+
+  .typeface__specimen {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 48rem) {
+  :root {
+    --spacing-page-x: 1.5rem;
+  }
+
+  .check-page__header {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    min-height: auto;
+    padding-block: var(--spacing-lg);
+  }
+
+  .check-page__title {
+    font-size: 2.25rem;
+  }
+
+  .check-page__description {
+    font-size: var(--font-body-16-size);
+  }
+
+  .check-page__content {
+    padding: var(--spacing-xl);
+  }
+
+  .type-scale__row {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .typeface__sample {
+    font-size: 3.5rem;
+  }
+
+  .typeface__name,
+  .typeface__specimen {
+    font-size: 1.5rem;
+  }
+}
