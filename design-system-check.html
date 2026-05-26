@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Design System 2.0 — Verificación tipográfica</title>
+  <title>Design System 2.0 — Verificación</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,205 +18,738 @@
 
     <main class="check-page__main">
       <header class="check-page__intro">
-        <h1 class="check-page__title">Tipografía</h1>
+        <h1 class="check-page__title">Design System 2.0</h1>
         <p class="check-page__description">
-          Esquema tipográfico de uso por configuración manual del usuario.
-          Por default, la familia aplicada es Poppins.
+          Página de verificación para comparar tokens de tipografía, color e iconografía con Figma.
+          Usa el <strong>menú flotante</strong> (esquina inferior derecha) para saltar a cualquier sección.
         </p>
       </header>
 
-      <hr class="check-page__separator" />
-
-      <section class="check-page__content" aria-labelledby="typeface-heading">
-        <!-- Familia tipográfica -->
-        <section class="typeface" aria-labelledby="typeface-heading">
-          <h2 id="typeface-heading" class="visually-hidden">Familia tipográfica</h2>
-          <div>
-            <p class="typeface__name">Poppins</p>
-            <p class="typeface__sample" aria-hidden="true">Ag</p>
-          </div>
-          <p class="typeface__specimen">
-            ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />
-            abcdefghijklmnopqrstuvwxyz<br />
-            0123456789 !@#$%^&amp;*()
+      <!-- ===================== TIPOGRAFÍA ===================== -->
+      <section id="tipografia" class="check-section" aria-labelledby="typography-page-title">
+        <header class="check-page__intro">
+          <h2 id="typography-page-title" class="check-page__title" style="font-size: 3rem;">Tipografía</h2>
+          <p class="check-page__description">
+            Esquema tipográfico de uso por configuración manual del usuario.
+            Por default, la familia aplicada es Poppins.
           </p>
-        </section>
+        </header>
 
         <hr class="check-page__separator" />
 
-        <!-- Headings -->
-        <section class="type-scale-group" aria-labelledby="headings-group">
-          <h2 id="headings-group" class="type-scale-group__heading">Headings</h2>
+        <section class="check-page__content" aria-labelledby="typeface-heading">
+          <section id="tipografia-typeface" class="typeface check-subsection" aria-labelledby="typeface-heading">
+            <h3 id="typeface-heading" class="visually-hidden">Familia tipográfica</h3>
+            <div>
+              <p class="typeface__name">Poppins</p>
+              <p class="typeface__sample" aria-hidden="true">Ag</p>
+            </div>
+            <p class="typeface__specimen">
+              ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />
+              abcdefghijklmnopqrstuvwxyz<br />
+              0123456789 !@#$%^&amp;*()
+            </p>
+          </section>
 
-          <article class="type-scale" aria-labelledby="h5-scale">
-            <header class="type-scale__header">
-              <h3 id="h5-scale" class="type-scale__title">H5 32</h3>
-              <span class="type-scale__meta">Font size: 32px</span>
-            </header>
-            <ul class="type-scale__row text-h5">
-              <li class="type-scale__item font-regular">H5 Regular</li>
-              <li class="type-scale__item font-medium">H5 Medium</li>
-              <li class="type-scale__item font-semibold">H5 Semibold</li>
-              <li class="type-scale__item font-bold">H5 Bold</li>
-            </ul>
-          </article>
+          <hr class="check-page__separator" />
 
-          <article class="type-scale" aria-labelledby="h6-scale">
-            <header class="type-scale__header">
-              <h3 id="h6-scale" class="type-scale__title">H6 24</h3>
-              <span class="type-scale__meta">Font size: 24px</span>
-            </header>
-            <ul class="type-scale__row text-h6">
-              <li class="type-scale__item font-regular">H6 Regular</li>
-              <li class="type-scale__item font-medium">H6 Medium</li>
-              <li class="type-scale__item font-semibold">H6 Semibold</li>
-              <li class="type-scale__item font-bold">H6 Bold</li>
-            </ul>
-          </article>
+          <section id="tipografia-headings" class="type-scale-group check-subsection" aria-labelledby="headings-group">
+            <h3 id="headings-group" class="type-scale-group__heading">Headings</h3>
+            <article class="type-scale" aria-labelledby="h5-scale">
+              <header class="type-scale__header">
+                <h4 id="h5-scale" class="type-scale__title">H5 32</h4>
+                <span class="type-scale__meta">Font size: 32px</span>
+              </header>
+              <ul class="type-scale__row text-h5">
+                <li class="type-scale__item font-regular">H5 Regular</li>
+                <li class="type-scale__item font-medium">H5 Medium</li>
+                <li class="type-scale__item font-semibold">H5 Semibold</li>
+                <li class="type-scale__item font-bold">H5 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="h6-scale">
+              <header class="type-scale__header">
+                <h4 id="h6-scale" class="type-scale__title">H6 24</h4>
+                <span class="type-scale__meta">Font size: 24px</span>
+              </header>
+              <ul class="type-scale__row text-h6">
+                <li class="type-scale__item font-regular">H6 Regular</li>
+                <li class="type-scale__item font-medium">H6 Medium</li>
+                <li class="type-scale__item font-semibold">H6 Semibold</li>
+                <li class="type-scale__item font-bold">H6 Bold</li>
+              </ul>
+            </article>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="tipografia-body" class="type-scale-group check-subsection" aria-labelledby="body-group">
+            <h3 id="body-group" class="type-scale-group__heading">Body</h3>
+            <article class="type-scale" aria-labelledby="body-20-scale">
+              <header class="type-scale__header">
+                <h4 id="body-20-scale" class="type-scale__title">Body 20</h4>
+                <span class="type-scale__meta">Font size: 20px</span>
+              </header>
+              <ul class="type-scale__row text-body-20">
+                <li class="type-scale__item font-regular">Body 20 Regular</li>
+                <li class="type-scale__item font-medium">Body 20 Medium</li>
+                <li class="type-scale__item font-semibold">Body 20 Semibold</li>
+                <li class="type-scale__item font-bold">Body 20 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="body-16-scale">
+              <header class="type-scale__header">
+                <h4 id="body-16-scale" class="type-scale__title">Body 16</h4>
+                <span class="type-scale__meta">Font size: 16px</span>
+              </header>
+              <ul class="type-scale__row text-body-16">
+                <li class="type-scale__item font-regular">Body 16 Regular</li>
+                <li class="type-scale__item font-medium">Body 16 Medium</li>
+                <li class="type-scale__item font-semibold">Body 16 Semibold</li>
+                <li class="type-scale__item font-bold">Body 16 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="body-14-scale">
+              <header class="type-scale__header">
+                <h4 id="body-14-scale" class="type-scale__title">Body 14</h4>
+                <span class="type-scale__meta">Font size: 14px</span>
+              </header>
+              <ul class="type-scale__row text-body-14">
+                <li class="type-scale__item font-regular">Body 14 Regular</li>
+                <li class="type-scale__item font-medium">Body 14 Medium</li>
+                <li class="type-scale__item font-semibold">Body 14 Semibold</li>
+                <li class="type-scale__item font-bold">Body 14 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="body-12-scale">
+              <header class="type-scale__header">
+                <h4 id="body-12-scale" class="type-scale__title">Body 12</h4>
+                <span class="type-scale__meta">Font size: 12px</span>
+              </header>
+              <ul class="type-scale__row text-body-12">
+                <li class="type-scale__item font-regular">Body 12 Regular</li>
+                <li class="type-scale__item font-medium">Body 12 Medium</li>
+                <li class="type-scale__item font-semibold">Body 12 Semibold</li>
+                <li class="type-scale__item font-bold">Body 12 Bold</li>
+              </ul>
+            </article>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="tipografia-overline" class="type-scale-group check-subsection" aria-labelledby="overline-group">
+            <h3 id="overline-group" class="type-scale-group__heading">Overline</h3>
+            <article class="type-scale" aria-labelledby="overline-16-scale">
+              <header class="type-scale__header">
+                <h4 id="overline-16-scale" class="type-scale__title">Overline 16</h4>
+                <span class="type-scale__meta">Font size: 16px</span>
+              </header>
+              <ul class="type-scale__row text-overline-16">
+                <li class="type-scale__item font-regular">Overline 16 Regular</li>
+                <li class="type-scale__item font-medium">Overline 16 Medium</li>
+                <li class="type-scale__item font-semibold">Overline 16 Semibold</li>
+                <li class="type-scale__item font-bold">Overline 16 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="overline-14-scale">
+              <header class="type-scale__header">
+                <h4 id="overline-14-scale" class="type-scale__title">Overline 14</h4>
+                <span class="type-scale__meta">Font size: 14px</span>
+              </header>
+              <ul class="type-scale__row text-overline-14">
+                <li class="type-scale__item font-regular">Overline 14 Regular</li>
+                <li class="type-scale__item font-medium">Overline 14 Medium</li>
+                <li class="type-scale__item font-semibold">Overline 14 Semibold</li>
+                <li class="type-scale__item font-bold">Overline 14 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="overline-12-scale">
+              <header class="type-scale__header">
+                <h4 id="overline-12-scale" class="type-scale__title">Overline 12</h4>
+                <span class="type-scale__meta">Font size: 12px</span>
+              </header>
+              <ul class="type-scale__row text-overline-12">
+                <li class="type-scale__item font-regular">Overline 12 Regular</li>
+                <li class="type-scale__item font-medium">Overline 12 Medium</li>
+                <li class="type-scale__item font-semibold">Overline 12 Semibold</li>
+                <li class="type-scale__item font-bold">Overline 12 Bold</li>
+              </ul>
+            </article>
+            <article class="type-scale" aria-labelledby="overline-10-scale">
+              <header class="type-scale__header">
+                <h4 id="overline-10-scale" class="type-scale__title">Overline 10</h4>
+                <span class="type-scale__meta">Font size: 10px</span>
+              </header>
+              <ul class="type-scale__row text-overline-10">
+                <li class="type-scale__item font-regular">Overline 10 Regular</li>
+                <li class="type-scale__item font-medium">Overline 10 Medium</li>
+                <li class="type-scale__item font-semibold">Overline 10 Semibold</li>
+                <li class="type-scale__item font-bold">Overline 10 Bold</li>
+              </ul>
+            </article>
+          </section>
         </section>
 
-        <hr class="check-page__separator" />
-
-        <!-- Body -->
-        <section class="type-scale-group" aria-labelledby="body-group">
-          <h2 id="body-group" class="type-scale-group__heading">Body</h2>
-
-          <article class="type-scale" aria-labelledby="body-20-scale">
-            <header class="type-scale__header">
-              <h3 id="body-20-scale" class="type-scale__title">Body 20</h3>
-              <span class="type-scale__meta">Font size: 20px</span>
-            </header>
-            <ul class="type-scale__row text-body-20">
-              <li class="type-scale__item font-regular">Body 20 Regular</li>
-              <li class="type-scale__item font-medium">Body 20 Medium</li>
-              <li class="type-scale__item font-semibold">Body 20 Semibold</li>
-              <li class="type-scale__item font-bold">Body 20 Bold</li>
-            </ul>
-          </article>
-
-          <article class="type-scale" aria-labelledby="body-16-scale">
-            <header class="type-scale__header">
-              <h3 id="body-16-scale" class="type-scale__title">Body 16</h3>
-              <span class="type-scale__meta">Font size: 16px</span>
-            </header>
-            <ul class="type-scale__row text-body-16">
-              <li class="type-scale__item font-regular">Body 16 Regular</li>
-              <li class="type-scale__item font-medium">Body 16 Medium</li>
-              <li class="type-scale__item font-semibold">Body 16 Semibold</li>
-              <li class="type-scale__item font-bold">Body 16 Bold</li>
-            </ul>
-          </article>
-
-          <article class="type-scale" aria-labelledby="body-14-scale">
-            <header class="type-scale__header">
-              <h3 id="body-14-scale" class="type-scale__title">Body 14</h3>
-              <span class="type-scale__meta">Font size: 14px</span>
-            </header>
-            <ul class="type-scale__row text-body-14">
-              <li class="type-scale__item font-regular">Body 14 Regular</li>
-              <li class="type-scale__item font-medium">Body 14 Medium</li>
-              <li class="type-scale__item font-semibold">Body 14 Semibold</li>
-              <li class="type-scale__item font-bold">Body 14 Bold</li>
-            </ul>
-          </article>
-
-          <article class="type-scale" aria-labelledby="body-12-scale">
-            <header class="type-scale__header">
-              <h3 id="body-12-scale" class="type-scale__title">Body 12</h3>
-              <span class="type-scale__meta">Font size: 12px</span>
-            </header>
-            <ul class="type-scale__row text-body-12">
-              <li class="type-scale__item font-regular">Body 12 Regular</li>
-              <li class="type-scale__item font-medium">Body 12 Medium</li>
-              <li class="type-scale__item font-semibold">Body 12 Semibold</li>
-              <li class="type-scale__item font-bold">Body 12 Bold</li>
-            </ul>
-          </article>
-        </section>
-
-        <hr class="check-page__separator" />
-
-        <!-- Overline -->
-        <section class="type-scale-group" aria-labelledby="overline-group">
-          <h2 id="overline-group" class="type-scale-group__heading">Overline</h2>
-
-          <article class="type-scale" aria-labelledby="overline-16-scale">
-            <header class="type-scale__header">
-              <h3 id="overline-16-scale" class="type-scale__title">Overline 16</h3>
-              <span class="type-scale__meta">Font size: 16px</span>
-            </header>
-            <ul class="type-scale__row text-overline-16">
-              <li class="type-scale__item font-regular">Overline 16 Regular</li>
-              <li class="type-scale__item font-medium">Overline 16 Medium</li>
-              <li class="type-scale__item font-semibold">Overline 16 Semibold</li>
-              <li class="type-scale__item font-bold">Overline 16 Bold</li>
-            </ul>
-          </article>
-
-          <article class="type-scale" aria-labelledby="overline-14-scale">
-            <header class="type-scale__header">
-              <h3 id="overline-14-scale" class="type-scale__title">Overline 14</h3>
-              <span class="type-scale__meta">Font size: 14px</span>
-            </header>
-            <ul class="type-scale__row text-overline-14">
-              <li class="type-scale__item font-regular">Overline 14 Regular</li>
-              <li class="type-scale__item font-medium">Overline 14 Medium</li>
-              <li class="type-scale__item font-semibold">Overline 14 Semibold</li>
-              <li class="type-scale__item font-bold">Overline 14 Bold</li>
-            </ul>
-          </article>
-
-          <article class="type-scale" aria-labelledby="overline-12-scale">
-            <header class="type-scale__header">
-              <h3 id="overline-12-scale" class="type-scale__title">Overline 12</h3>
-              <span class="type-scale__meta">Font size: 12px</span>
-            </header>
-            <ul class="type-scale__row text-overline-12">
-              <li class="type-scale__item font-regular">Overline 12 Regular</li>
-              <li class="type-scale__item font-medium">Overline 12 Medium</li>
-              <li class="type-scale__item font-semibold">Overline 12 Semibold</li>
-              <li class="type-scale__item font-bold">Overline 12 Bold</li>
-            </ul>
-          </article>
-
-          <article class="type-scale" aria-labelledby="overline-10-scale">
-            <header class="type-scale__header">
-              <h3 id="overline-10-scale" class="type-scale__title">Overline 10</h3>
-              <span class="type-scale__meta">Font size: 10px</span>
-            </header>
-            <ul class="type-scale__row text-overline-10">
-              <li class="type-scale__item font-regular">Overline 10 Regular</li>
-              <li class="type-scale__item font-medium">Overline 10 Medium</li>
-              <li class="type-scale__item font-semibold">Overline 10 Semibold</li>
-              <li class="type-scale__item font-bold">Overline 10 Bold</li>
-            </ul>
-          </article>
-        </section>
+        <aside class="check-banner" aria-label="Verificación tipografía">
+          <span class="check-banner__icon" aria-hidden="true">i</span>
+          <p class="check-banner__text">
+            Comparar con
+            <a class="check-banner__link" href="https://www.figma.com/design/FtruT1cL2ujai9ytqwVaN4/Design-System-2.0?node-id=4-8653" target="_blank" rel="noopener noreferrer">Typography en Figma</a>
+            → Inspeccionar <code>font-family</code>, <code>font-size</code>, <code>font-weight</code> y <code>letter-spacing</code>.
+          </p>
+        </aside>
       </section>
 
-      <hr class="check-page__separator" />
+      <!-- ===================== COLORES ===================== -->
+      <section id="colores" class="check-section" aria-labelledby="colors-page-title">
+        <header class="check-page__intro">
+          <h2 id="colors-page-title" class="check-page__title" style="font-size: 3rem;">Colores</h2>
+          <p class="check-page__description">
+            Identidad cromática del ecosistema CAD mediante Design Tokens.
+            Separación entre valor y función para modo claro/oscuro y personalización por cliente.
+          </p>
+        </header>
 
-      <!-- Guía de verificación -->
-      <aside class="check-banner" aria-label="Instrucciones de verificación">
-        <span class="check-banner__icon" aria-hidden="true">i</span>
-        <p class="check-banner__text">
-          Compara esta página con
-          <a class="check-banner__link" href="https://www.figma.com/design/FtruT1cL2ujai9ytqwVaN4/Design-System-2.0?node-id=4-8653" target="_blank" rel="noopener noreferrer">
-            Typography en Figma
-          </a>
-          → Inspecciona cada fila con DevTools (Computed) para validar familia, tamaño, peso y letter-spacing.
-        </p>
-      </aside>
+        <hr class="check-page__separator" />
 
-      <aside class="audit-panel" aria-label="Valores esperados">
-        <h2 class="audit-panel__title">Valores esperados (auditoría rápida)</h2>
+        <section class="check-page__content color-block" aria-labelledby="brand-colors-title">
+          <!-- A. Brand -->
+          <header id="colores-brand" class="color-block__header check-subsection">
+            <h3 id="brand-colors-title" class="color-block__title">A. Colores de Marca (Brand)</h3>
+            <p class="color-block__description">
+              Colores que identifican al administrador y al producto core.
+            </p>
+          </header>
+
+          <div class="color-group">
+            <header class="color-block__header">
+              <h4 class="color-group__label">Brand/Primary</h4>
+              <p class="color-block__description">
+                Representan la marca Seguritech en interfaces y componentes principales.
+              </p>
+            </header>
+            <div class="color-row">
+              <p class="color-group__note">SeguriBlue</p>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-brand-primary);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">brand/primary</span>
+                    <span class="color-swatch__hex">#2A4A93</span>
+                    <span class="color-swatch__var">--color-brand-primary</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-brand-secondary);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">brand/secondary</span>
+                    <span class="color-swatch__hex">#4573FF</span>
+                    <span class="color-swatch__var">--color-brand-secondary</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-brand-accent);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">brand/accent</span>
+                    <span class="color-swatch__hex">#DB2C34</span>
+                    <span class="color-swatch__var">--color-brand-accent</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <hr class="check-page__separator" />
+
+          <!-- Surface -->
+          <header id="colores-surface" class="color-block__header check-subsection">
+            <h3 class="color-block__title">Surface</h3>
+            <p class="color-block__description">
+              Variedad visual sin romper la identidad. Ideales para fondos, paneles y tablas.
+            </p>
+          </header>
+
+          <div class="color-group">
+            <div class="color-row">
+              <p class="color-group__note">Background</p>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview color-swatch__preview--bordered" style="background-color: var(--color-surface-main);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">surface/main</span>
+                    <span class="color-swatch__hex">#FFFFFF</span>
+                    <span class="color-swatch__var">--color-surface-main</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-surface-content);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">surface/content</span>
+                    <span class="color-swatch__hex">#F8F8F8</span>
+                    <span class="color-swatch__var">--color-surface-content</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <p class="color-group__note">Sections</p>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-surface-primary);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">surface/primary</span>
+                    <span class="color-swatch__hex">#263550</span>
+                    <span class="color-swatch__var">--color-surface-primary</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-surface-secondary);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">surface/secondary</span>
+                    <span class="color-swatch__hex">#15243E</span>
+                    <span class="color-swatch__var">--color-surface-secondary</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <p class="color-group__note">Tables</p>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-surface-row-zebra);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">surface/row-zebra</span>
+                    <span class="color-swatch__hex">#F3F3F3</span>
+                    <span class="color-swatch__var">--color-surface-row-zebra</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <hr class="check-page__separator" />
+
+          <!-- Status -->
+          <header id="colores-status" class="color-block__header check-subsection">
+            <h3 class="color-block__title">Colores de estado</h3>
+            <p class="color-block__description">
+              Comunican al usuario el estado del sistema: éxito, atención, error o inactividad.
+            </p>
+          </header>
+
+          <div class="color-group">
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Error</p>
+                <p class="color-group__note">Acciones destructivas o fallos del sistema.</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-error);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/error</span>
+                    <span class="color-swatch__hex">#F04438</span>
+                    <span class="color-swatch__var">--color-status-error</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-error-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/error-mid</span>
+                    <span class="color-swatch__hex">#EA8881</span>
+                    <span class="color-swatch__var">--color-status-error-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-error-light);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/error-light</span>
+                    <span class="color-swatch__hex">#FDE1DF</span>
+                    <span class="color-swatch__var">--color-status-error-light</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Success</p>
+                <p class="color-group__note">Confirmaciones y tendencias favorables.</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-success);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/success</span>
+                    <span class="color-swatch__hex">#30A07B</span>
+                    <span class="color-swatch__var">--color-status-success</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-success-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/success-mid</span>
+                    <span class="color-swatch__hex">#91DBB7</span>
+                    <span class="color-swatch__var">--color-status-success-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-success-light);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/success-light</span>
+                    <span class="color-swatch__hex">#D1F0E1</span>
+                    <span class="color-swatch__var">--color-status-success-light</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Neutral</p>
+                <p class="color-group__note">Estados informativos sin connotación de error o éxito.</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-neutral);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/neutral</span>
+                    <span class="color-swatch__hex">#4573FF</span>
+                    <span class="color-swatch__var">--color-status-neutral</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-neutral-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/neutral-mid</span>
+                    <span class="color-swatch__hex">#A1B8FF</span>
+                    <span class="color-swatch__var">--color-status-neutral-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-neutral-light);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/neutral-light</span>
+                    <span class="color-swatch__hex">#DFE7FF</span>
+                    <span class="color-swatch__var">--color-status-neutral-light</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Disable</p>
+                <p class="color-group__note">Elementos deshabilitados o inactivos.</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-status-disable);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">status/disable</span>
+                    <span class="color-swatch__hex">#A0A0A0</span>
+                    <span class="color-swatch__var">--color-status-disable</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <hr class="check-page__separator" />
+
+          <!-- Incidentes -->
+          <header id="colores-impact" class="color-block__header check-subsection">
+            <h3 class="color-block__title">Incidentes</h3>
+            <p class="color-block__description">
+              Niveles de impacto de incidentes en el ecosistema CAD.
+            </p>
+          </header>
+
+          <div class="color-group">
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Alto impacto</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-impact-high);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/high</span>
+                    <span class="color-swatch__hex">#FD4D4D</span>
+                    <span class="color-swatch__var">--color-impact-high</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-impact-high-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/high-mid</span>
+                    <span class="color-swatch__hex">#F5B7B9</span>
+                    <span class="color-swatch__var">--color-impact-high-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background: var(--gradient-impact-high);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/high-gradient</span>
+                    <span class="color-swatch__hex">→ transparente</span>
+                    <span class="color-swatch__var">--gradient-impact-high</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Medio impacto</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-impact-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/mid</span>
+                    <span class="color-swatch__hex">#FECD2E</span>
+                    <span class="color-swatch__var">--color-impact-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-impact-mid-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/mid-mid</span>
+                    <span class="color-swatch__hex">#FFEDAF</span>
+                    <span class="color-swatch__var">--color-impact-mid-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background: var(--gradient-impact-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/mid-gradient</span>
+                    <span class="color-swatch__hex">→ transparente</span>
+                    <span class="color-swatch__var">--gradient-impact-mid</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="color-row">
+              <div>
+                <p class="color-group__label">Bajo impacto</p>
+              </div>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-impact-low);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/low</span>
+                    <span class="color-swatch__hex">#2DA330</span>
+                    <span class="color-swatch__var">--color-impact-low</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-impact-low-mid);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/low-mid</span>
+                    <span class="color-swatch__hex">#89DD95</span>
+                    <span class="color-swatch__var">--color-impact-low-mid</span>
+                  </div>
+                </li>
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background: var(--gradient-impact-low);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">impact/low-gradient</span>
+                    <span class="color-swatch__hex">→ transparente</span>
+                    <span class="color-swatch__var">--gradient-impact-low</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <hr class="check-page__separator" />
+
+          <!-- Integraciones IA -->
+          <header id="colores-integration" class="color-block__header check-subsection">
+            <h3 class="color-block__title">Integraciones (IA)</h3>
+            <p class="color-block__description">
+              Sugerencias del sistema y respuestas de asistentes integrados.
+            </p>
+          </header>
+
+          <div class="color-group">
+            <div class="color-row">
+              <p class="color-group__note">Sugerencias del sistema</p>
+              <ul class="color-row__swatches">
+                <li class="color-swatch">
+                  <div class="color-swatch__preview" style="background-color: var(--color-integration-ia);"></div>
+                  <div class="color-swatch__body">
+                    <span class="color-swatch__token">integration/ia</span>
+                    <span class="color-swatch__hex">#14DF9B</span>
+                    <span class="color-swatch__var">--color-integration-ia</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <aside class="check-banner" aria-label="Verificación colores">
+          <span class="check-banner__icon" aria-hidden="true">i</span>
+          <p class="check-banner__text">
+            Comparar con
+            <a class="check-banner__link" href="https://www.figma.com/design/FtruT1cL2ujai9ytqwVaN4/Design-System-2.0?node-id=4-8811" target="_blank" rel="noopener noreferrer">Colores en Figma</a>
+            → Inspeccionar <code>background-color</code> y confirmar que proviene de <code>var(--color-*)</code>.
+          </p>
+        </aside>
+      </section>
+
+      <!-- ===================== ICONOGRAFÍA ===================== -->
+      <section id="iconografia" class="check-section" aria-labelledby="icons-page-title">
+        <header class="check-page__intro">
+          <h2 id="icons-page-title" class="check-page__title" style="font-size: 3rem;">Iconografía</h2>
+          <p class="check-page__description">
+            Los iconos proporcionan contexto visual y mejoran la usabilidad.
+            Tamaño base <strong>24×24 px</strong> · trazo archivos <strong>1px</strong>.
+          </p>
+        </header>
+
+        <hr class="check-page__separator" />
+
+        <section class="check-page__content">
+          <section id="iconografia-params" class="check-subsection">
+            <header class="color-block__header">
+              <h3 class="color-block__title">Parámetros técnicos</h3>
+            </header>
+            <dl class="icon-specs">
+              <div class="icon-specs__item">
+                <dt class="icon-specs__label">Tamaño base</dt>
+                <dd class="icon-specs__value">--icon-size-md · 1.5rem (24px)</dd>
+              </div>
+              <div class="icon-specs__item">
+                <dt class="icon-specs__label">Color UI neutro</dt>
+                <dd class="icon-specs__value">--icon-color-default · #9C9D9F</dd>
+              </div>
+              <div class="icon-specs__item">
+                <dt class="icon-specs__label">Color activo</dt>
+                <dd class="icon-specs__value">--icon-color-active · #4573FF</dd>
+              </div>
+              <div class="icon-specs__item">
+                <dt class="icon-specs__label">Archivos (tema)</dt>
+                <dd class="icon-specs__value">Light #FFF · Dark #060522</dd>
+              </div>
+            </dl>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="iconografia-involucrados" class="check-subsection">
+            <header class="color-block__header">
+              <h3 class="color-block__title">Involucrados</h3>
+              <p class="color-block__description">10 iconos · gap 38px · 24×24</p>
+            </header>
+            <ul class="icon-grid">
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">PI</span></div><span class="icon-tile__token">personas-involucradas</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">II</span></div><span class="icon-tile__token">inmuebles-involucrados</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">VI</span></div><span class="icon-tile__token">vehiculos-involucrados</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">TI</span></div><span class="icon-tile__token">telefonos-involucrados</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">AI</span></div><span class="icon-tile__token">armas-involucradas</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">SI</span></div><span class="icon-tile__token">sustancias-involucradas</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">DI</span></div><span class="icon-tile__token">documentos-involucrados</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">FR</span></div><span class="icon-tile__token">fraudes</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">FC</span></div><span class="icon-tile__token">fraude-cibernetico</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">FB</span></div><span class="icon-tile__token">fraude-bancario</span></li>
+            </ul>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="iconografia-incidente" class="check-subsection">
+            <header class="color-block__header">
+              <h3 class="color-block__title">Detalles de incidente</h3>
+              <p class="color-block__description">4 iconos · gap ~25px</p>
+            </header>
+            <ul class="icon-grid">
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">UB</span></div><span class="icon-tile__token">ubicacion-incidente</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">DT</span></div><span class="icon-tile__token">detalle-incidente</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">IN</span></div><span class="icon-tile__token">involucrados-incidente</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">NT</span></div><span class="icon-tile__token">notas-incidente</span></li>
+            </ul>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="iconografia-menu" class="check-subsection">
+            <header class="color-block__header">
+              <h3 class="color-block__title">Menú lateral</h3>
+              <p class="color-block__description">8 iconos · gap 28px</p>
+            </header>
+            <ul class="icon-grid">
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">HM</span></div><span class="icon-tile__token">home</span><span class="icon-tile__meta">~23.2px</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">AL</span></div><span class="icon-tile__token">alert-triangle-filled</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">CH</span></div><span class="icon-tile__token">chats 1</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">VH</span></div><span class="icon-tile__token">vehicles 1</span><span class="icon-tile__meta">25×24</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">QA</span></div><span class="icon-tile__token">quick_access 1</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">CT</span></div><span class="icon-tile__token">contacts 1</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">CS</span></div><span class="icon-tile__token">consult</span></li>
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">NP</span></div><span class="icon-tile__token">no-procedentes</span></li>
+            </ul>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="iconografia-acciones" class="check-subsection">
+            <header class="color-block__header">
+              <h3 class="color-block__title">Acciones</h3>
+            </header>
+            <ul class="icon-grid">
+              <li class="icon-tile"><div class="icon-tile__preview"><span class="icon-tile__glyph">RM</span></div><span class="icon-tile__token">remarcar</span><span class="icon-tile__meta">~23.2px</span></li>
+            </ul>
+          </section>
+
+          <hr class="check-page__separator" />
+
+          <section id="iconografia-archivos" class="check-subsection">
+            <header class="color-block__header">
+              <h3 class="color-block__title">Archivos (icon/doc)</h3>
+              <p class="color-block__description">21 tipos · 24×24 · trazo 1px · light / dark</p>
+            </header>
+            <ul class="icon-grid">
+              <li class="icon-tile icon-tile--file-fig"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">FIG</span></div><span class="icon-tile__token">fig</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">PSD</span></div><span class="icon-tile__token">psd</span></li>
+              <li class="icon-tile icon-tile--file-ai"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">AI</span></div><span class="icon-tile__token">ai</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">ID</span></div><span class="icon-tile__token">indd</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">AE</span></div><span class="icon-tile__token">ae</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">SK</span></div><span class="icon-tile__token">sketch</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">PNG</span></div><span class="icon-tile__token">png</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">MP3</span></div><span class="icon-tile__token">mp3</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">MP4</span></div><span class="icon-tile__token">mp4</span></li>
+              <li class="icon-tile icon-tile--file-ppt"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">PPT</span></div><span class="icon-tile__token">ppt</span></li>
+              <li class="icon-tile icon-tile--file-pdf"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">PDF</span></div><span class="icon-tile__token">pdf</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">TXT</span></div><span class="icon-tile__token">txt</span></li>
+              <li class="icon-tile icon-tile--file-xls"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">XLS</span></div><span class="icon-tile__token">xls</span></li>
+              <li class="icon-tile icon-tile--file-html"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">HTM</span></div><span class="icon-tile__token">html</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">EML</span></div><span class="icon-tile__token">eml</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">3D</span></div><span class="icon-tile__token">3d</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">CAL</span></div><span class="icon-tile__token">cal</span></li>
+              <li class="icon-tile icon-tile--file-default"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">SQL</span></div><span class="icon-tile__token">sql</span></li>
+              <li class="icon-tile icon-tile--file-zip"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">ZIP</span></div><span class="icon-tile__token">zip</span></li>
+              <li class="icon-tile icon-tile--file-locked"><div class="icon-tile__preview icon-tile__preview--file"><span class="icon-tile__glyph">🔒</span></div><span class="icon-tile__token">locked</span></li>
+            </ul>
+            <p class="color-block__description" style="margin-top: 1rem;">
+              Sustituir placeholders por SVG exportados desde Figma. Referencia extendida: Tabler Icons (4000+).
+            </p>
+          </section>
+        </section>
+
+        <aside class="check-banner" aria-label="Verificación iconografía">
+          <span class="check-banner__icon" aria-hidden="true">i</span>
+          <p class="check-banner__text">
+            Comparar con
+            <a class="check-banner__link" href="https://www.figma.com/design/FtruT1cL2ujai9ytqwVaN4/Design-System-2.0?node-id=4-9437" target="_blank" rel="noopener noreferrer">Iconografía en Figma</a>
+            → Validar <code>width</code>/<code>height</code> 24px y <code>color: var(--icon-*)</code>.
+          </p>
+        </aside>
+      </section>
+
+      <aside id="auditoria" class="audit-panel check-subsection" aria-label="Auditoría rápida">
+        <h2 class="audit-panel__title">Valores esperados (DevTools)</h2>
         <ul class="audit-panel__list">
-          <li><code>font-family</code> → "Poppins", system-ui, sans-serif</li>
-          <li><code>font-weight</code> → 400 | 500 | 600 | 700 únicamente</li>
-          <li><code>font-size</code> → 32, 24, 20, 16, 14, 12, 10 px (vía tokens rem)</li>
-          <li><code>line-height</code> → 1 (100%)</li>
-          <li><code>letter-spacing</code> → 0 en Heading/Body; 0.02em en Overline</li>
-          <li><code>text-transform</code> → uppercase solo en clases <code>.text-overline-*</code></li>
+          <li><strong>Tipografía:</strong> Poppins · pesos 400/500/600/700 · line-height 1</li>
+          <li><strong>Colores:</strong> tokens <code>--color-*</code> y <code>--gradient-*</code></li>
+          <li><strong>Iconos:</strong> <code>--icon-size-md</code> (24px) · <code>--icon-color-*</code></li>
+          <li><strong>Prohibido:</strong> hex o px sueltos en componentes de producción</li>
         </ul>
       </aside>
     </main>
@@ -225,6 +758,148 @@
       <p class="check-page__copyright">© Seguritech</p>
     </footer>
   </article>
+
+  <nav class="float-nav" id="float-nav" aria-label="Navegación rápida por secciones">
+    <button
+      type="button"
+      class="float-nav__toggle"
+      id="float-nav-toggle"
+      aria-expanded="false"
+      aria-controls="float-nav-panel"
+    >
+      <span class="float-nav__toggle-icon" aria-hidden="true"></span>
+      <span class="float-nav__toggle-text">Secciones</span>
+    </button>
+
+    <div
+      id="float-nav-panel"
+      class="float-nav__panel"
+      role="region"
+      aria-labelledby="float-nav-title"
+      aria-hidden="true"
+    >
+      <header class="float-nav__header">
+        <p id="float-nav-title" class="float-nav__title">Índice de verificación</p>
+        <p class="float-nav__subtitle">Saltar sin volver arriba</p>
+      </header>
+
+      <div class="float-nav__body">
+        <ul class="float-nav__list">
+          <li class="float-nav__group">
+            <button type="button" class="float-nav__group-toggle" aria-expanded="true">
+              Tipografía
+            </button>
+            <ul class="float-nav__sublist">
+              <li><a class="float-nav__link float-nav__link--top" href="#tipografia">Vista general</a></li>
+              <li><a class="float-nav__link" href="#tipografia-typeface">Familia Poppins</a></li>
+              <li><a class="float-nav__link" href="#tipografia-headings">Headings</a></li>
+              <li><a class="float-nav__link" href="#tipografia-body">Body</a></li>
+              <li><a class="float-nav__link" href="#tipografia-overline">Overline</a></li>
+            </ul>
+          </li>
+
+          <li class="float-nav__group">
+            <button type="button" class="float-nav__group-toggle" aria-expanded="true">
+              Colores
+            </button>
+            <ul class="float-nav__sublist">
+              <li><a class="float-nav__link float-nav__link--top" href="#colores">Vista general</a></li>
+              <li><a class="float-nav__link" href="#colores-brand">Brand</a></li>
+              <li><a class="float-nav__link" href="#colores-surface">Surface</a></li>
+              <li><a class="float-nav__link" href="#colores-status">Status</a></li>
+              <li><a class="float-nav__link" href="#colores-impact">Impact</a></li>
+              <li><a class="float-nav__link" href="#colores-integration">Integration / IA</a></li>
+            </ul>
+          </li>
+
+          <li class="float-nav__group">
+            <button type="button" class="float-nav__group-toggle" aria-expanded="true">
+              Iconografía
+            </button>
+            <ul class="float-nav__sublist">
+              <li><a class="float-nav__link float-nav__link--top" href="#iconografia">Vista general</a></li>
+              <li><a class="float-nav__link" href="#iconografia-params">Parámetros</a></li>
+              <li><a class="float-nav__link" href="#iconografia-involucrados">Involucrados</a></li>
+              <li><a class="float-nav__link" href="#iconografia-incidente">Detalle incidente</a></li>
+              <li><a class="float-nav__link" href="#iconografia-menu">Menú lateral</a></li>
+              <li><a class="float-nav__link" href="#iconografia-acciones">Acciones</a></li>
+              <li><a class="float-nav__link" href="#iconografia-archivos">Archivos</a></li>
+            </ul>
+          </li>
+
+          <li class="float-nav__group">
+            <a class="float-nav__link float-nav__link--top" href="#auditoria">Auditoría DevTools</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <script>
+    (function () {
+      var nav = document.getElementById("float-nav");
+      var toggle = document.getElementById("float-nav-toggle");
+      var panel = document.getElementById("float-nav-panel");
+      var links = nav.querySelectorAll(".float-nav__link[href^='#']");
+      var sections = Array.prototype.slice.call(
+        document.querySelectorAll(".check-section, .check-subsection[id], #auditoria")
+      );
+
+      function setNavOpen(open) {
+        nav.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        panel.setAttribute("aria-hidden", open ? "false" : "true");
+      }
+
+      toggle.addEventListener("click", function () {
+        setNavOpen(!nav.classList.contains("is-open"));
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && nav.classList.contains("is-open")) {
+          setNavOpen(false);
+          toggle.focus();
+        }
+      });
+
+      nav.querySelectorAll(".float-nav__group-toggle").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var group = btn.closest(".float-nav__group");
+          var collapsed = group.classList.toggle("is-collapsed");
+          btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+        });
+      });
+
+      links.forEach(function (link) {
+        link.addEventListener("click", function () {
+          if (window.matchMedia("(max-width: 48rem)").matches) {
+            setNavOpen(false);
+          }
+        });
+      });
+
+      if ("IntersectionObserver" in window && sections.length) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var id = entry.target.id;
+              links.forEach(function (link) {
+                var active = link.getAttribute("href") === "#" + id;
+                link.classList.toggle("is-active", active);
+                if (active) link.setAttribute("aria-current", "location");
+                else link.removeAttribute("aria-current");
+              });
+            });
+          },
+          { rootMargin: "-20% 0px -60% 0px", threshold: 0 }
+        );
+        sections.forEach(function (section) {
+          if (section.id) observer.observe(section);
+        });
+      }
+    })();
+  </script>
 
   <style>
     .visually-hidden {
@@ -237,6 +912,12 @@
       clip: rect(0, 0, 0, 0);
       white-space: nowrap;
       border: 0;
+    }
+
+    .check-page__description code {
+      font-family: ui-monospace, monospace;
+      font-size: 0.9em;
+      color: var(--color-brand-primary);
     }
   </style>
 </body>
